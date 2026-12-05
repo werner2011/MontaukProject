@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use ARCANA, please cite this software prototype and the relevant background papers."
+title: "ARCANA III: Geometry of Affect and Physics of Temporal Order"
+type: software
+version: 3.0.0
+authors:
+  - name: "ARCANA contributors"
+license: MIT
+abstract: "Exploratory synthetic affective networks and controlled finite temporal-order simulations. Not an empirical neural or consciousness model."

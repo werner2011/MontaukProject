@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "arcana-temporal-lab"
+version = "3.0.0"
+description = "Synthetic affective networks and controlled temporal-order experiments"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26,<3", "scipy>=1.11,<2", "networkx>=3.2,<4", "plotly>=5.24,<7"]
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+[project.scripts]
+arcana = "arcana.cli:main"
+[tool.setuptools.packages.find]
+where = ["src"]
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "--basetemp=.pytest-tmp"
