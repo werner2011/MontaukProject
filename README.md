@@ -8,6 +8,22 @@
 
 > Research prototype, not an empirical neuroscientific discovery. The affective, quantum and classical systems are independent. No evidence is presented that love, consciousness or the brain constitutes a time crystal, nor that hidden physical dimensions exist.
 
+# MontaukProject — ARCANA III
+
+### Computational Reality Laboratory
+
+[![Tests](https://github.com/werner2011/MontaukProject/actions/workflows/test.yml/badge.svg)](https://github.com/werner2011/MontaukProject/actions)
+![License](https://img.shields.io/badge/license-MIT-green)
+![Python](https://img.shields.io/badge/python-3.10%2B-blue)
+
+## Explore the interactive research laboratory
+
+[Launch MontaukProject Research Atlas](https://werner2011.github.io/MontaukProject/)
+
+Exploring affective geometry, connectomics,
+quantum dynamics and temporal order through
+reproducible computational experiments.
+
 ## Why ARCANA?
 
 The project asks how collective dynamics can create stable patterns in high-dimensional state spaces, and how the choice of observable changes their detection. The affective coordinates are an explicitly authored toy representation of reward, bonding and safety. The temporal-order experiments use actual mathematical models, but are not laboratory measurements.
